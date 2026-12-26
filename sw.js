@@ -1,7 +1,7 @@
 /* Lari Pelangi Mikaila — service worker.
    Cache app-shell saja; video kamera tidak pernah disentuh/diunggah.
    Naikkan versi CACHE setiap index.html diperbarui. */
-var CACHE = "lari-pelangi-v1";
+var CACHE = "lari-pelangi-v2";
 var APP_SHELL = [
   "./",
   "./index.html",
